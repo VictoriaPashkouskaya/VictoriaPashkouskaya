@@ -8,15 +8,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header"/>
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/LOCATION-BILBAO,_BIZKAIA-DC143C?style=flat-square&labelColor=111111"/>
-  <img src="https://img.shields.io/badge/OPEN_TO-REMOTE-DC143C?style=flat-square&labelColor=111111"/>
-</p>
-<h3 align="center">ABOUT ME</h3>
-<p align="center">
-  <b>Technology is not just about writing code.It's about understanding how everything connects.</b>
-</p>
-
 <h3 align="center">TECH STACK</h3>
 <table align="center">
 <tr>
