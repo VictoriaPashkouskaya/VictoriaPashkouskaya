@@ -38,7 +38,7 @@
   🇷🇺 Russian &nbsp;·&nbsp;
   🇺🇦 Ukrainian &nbsp;·&nbsp;
   🇪🇸 Spanish &nbsp;·&nbsp;
-  <img src="" width="20" alt="Euskadi"> eus Euskera &nbsp;·&nbsp;
+  EUS Euskera &nbsp;·&nbsp;
   🇬🇧 English
 </p>
 <h3 align="center">CURIOSITY IS NOT A BUG. IT'S A FEATURE.</h3>
