@@ -17,24 +17,9 @@
 <td align="center" width="25%"><b>TOOLS & INFRASTRUCTURE</b><br/><img src="https://skillicons.dev/icons?i=git,docker,vscode&theme=dark"/></td>
 </tr>
 </table>
-
-<h3 align="center"> GITHUB ANALYTICS</h3>
-
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=VictoriaPashkouskaya&show_icons=true&hide_border=true&bg_color=0D1117&title_color=DC143C&icon_color=DC143C&text_color=FFFFFF&ring_color=DC143C"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictoriaPashkouskaya&layout=compact&hide_border=true&bg_color=0D1117&title_color=DC143C&text_color=FFFFFF"/>
+  <img src="https://github.com/VictoriaPashkouskaya/VictoriaPashkouskaya/blob/main/Z3us.gif" width="130"/>
 </p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=VictoriaPashkouskaya&bg_color=0D1117&color=FFFFFF&line=DC143C&point=FFFFFF&area=true&hide_border=true"/>
-</p>
-
-
-
----
-
-<h3 align="center">CONNECT</h3>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/victoria-pashkouskaya-4ab140280">
     <img src="https://img.shields.io/badge/LINKEDIN-DC143C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"/>
@@ -50,15 +35,13 @@
   </a>
 </p>
 <p align="center">
-  <img src="https://github.com/VictoriaPashkouskaya/VictoriaPashkouskaya/blob/main/Z3us.gif" width="130"/>
+  🇷🇺 Russian &nbsp;·&nbsp;
+  🇺🇦 Ukrainian &nbsp;·&nbsp;
+  🇪🇸 Spanish &nbsp;·&nbsp;
+  <img src="https://flagcdn.com/w40/es-pv.png" width="20" alt="Euskadi"> Euskera &nbsp;·&nbsp;
+  🇬🇧 English
 </p>
-<p align="center">
-  🇷🇺 Russian &nbsp; · &nbsp; 🇺🇦 Ukrainian &nbsp; · &nbsp; 🇪🇸 Spanish<br/>
-  Euskera &nbsp; · &nbsp; 🇬🇧 English
-</p>
-
 <h3 align="center">CURIOSITY IS NOT A BUG. IT'S A FEATURE.</h3>
-
 <p align="center">
   <sub>Victoria Pashkouskaya · GitHub Portfolio</sub>
 </p>
